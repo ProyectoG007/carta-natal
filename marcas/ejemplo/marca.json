@@ -1,0 +1,8 @@
+{
+  "marca": "eabel",
+  "idioma": "es",
+  "casas": "placidus",
+  "hora_repetida": "primera",
+  "orbes": {"conjuncion": 8, "oposicion": 8, "trigono": 7, "cuadratura": 7, "sextil": 5},
+  "fecha_minima": "1900-01-01"
+}
